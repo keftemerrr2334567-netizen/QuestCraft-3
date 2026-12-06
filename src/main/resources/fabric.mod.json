@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "questcraft",
+  "version": "${version}",
+  "name": "QuestCraft",
+  "description": "Квесты Джамала, скупщик Черрик, общая валюта и боковая панель статистики.",
+  "authors": ["QuestCraft"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.questcraft.QuestCraft"],
+    "client": ["com.questcraft.client.QuestCraftClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
